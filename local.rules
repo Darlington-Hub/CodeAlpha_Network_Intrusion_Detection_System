@@ -1,0 +1,1 @@
+alert ip any any -> any any (msg:"GMC-IDS: Network Activity Detected"; sid:1000001; rev:3;)
